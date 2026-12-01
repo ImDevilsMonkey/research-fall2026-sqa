@@ -1,0 +1,8 @@
+{
+ "files": 9630,
+ "tested": 6152,
+ "passed": 4319,
+ "failed": 1833,
+ "skipped": 3478,
+ "excluded_tests": 3041
+}

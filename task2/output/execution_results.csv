@@ -1,0 +1,308 @@
+Repository,TypeScriptPercent,ExtensionRoot,PackageManager,InstallStatus,BuildCommand,BuildStatus,EntryPoint,EntryLoads,ActivateExported,ActivationResult,Runnable,FailureStage,FailureReason
+076923-python-image-preview,5.0,.,npm,Passed,npm run compile,Failed,,,,,No,build,[1m[31mERROR[39m[22m in [1m[32mmain[39m[22m | [1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './src/extension.ts' in '076923-python-image-preview'[39m[22m | webpack 5.113.0 compiled with [1m[31m1 error[39m[22m in 49 ms
+42Crunch-vscode-openapi,67.55,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,error: TypeError: customTags is not iterable,Yes,,
+aaron-bond-better-comments,8.7,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,error: TypeError: items is not iterable,Yes,,
+aeschli-vscode-css-formatter,35.0,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension-node,No,No,,No,load,entry point not produced by build: extension-node
+akamud-vscode-theme-onedark,7.14,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+akamud-vscode-theme-onelight,7.5,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+alefragnani-vscode-bookmarks,10.64,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,dist/extension-node.js,No,No,,No,load,Error: Cannot find module '../vscode-bookmarks-core/src/constants'
+alefragnani-vscode-project-manager,15.09,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,dist/extension.js,No,No,,No,load,Error: Cannot find module '../vscode-project-manager-core/src/autodetect/locators'
+AlexCovizzi-vscode-sqlite,63.23,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+alexkrechik-VSCucumberAutoComplete,25.76,.,npm,Passed,npm run compile,Passed,gclient/out/extension.js,Yes,Yes,activated,Yes,,
+almenon-arepl-vscode,42.05,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+amir9480-vscode-laravel-extra-intellisense,40.0,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+angular-vscode-ng-language-service,42.5,.,pnpm,Passed,tsc -p tsconfig.json,Passed,bazel-bin/client/src/extension,No,No,,No,load,entry point not produced by build: extension
+ansible-vscode-ansible,37.28,.,yarn-berry,Passed,yarn run compile,Passed,out/client/src/extension.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'enabled'),Yes,,
+astral-sh-ruff-vscode,24.59,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+atlassian-atlascode,78.18,.,npm,Passed,npm run compile,Failed,,,,,No,build,"npm warn Unknown env config ""unsafe-perm"". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options. | npm warn Unknown project config ""unsafe-perm"". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options. | > atlascode@0.0.0 clean | > rm -rf ./build | 'rm' is not recognized as an internal or exte"
+austin------code-gnu-global,44.44,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+aws-aws-toolkit-vscode,68.89,packages/amazonq,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,packages/amazonq/dist/src/extensionNode.js,No,No,,No,load,Error: Cannot find module 'aws-aws-toolkit-vscode\node_modules\aws-core-vscode\dist\src\auth\index.js'
+azemoh-vscode-one-monokai,5.26,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+azure-azure-dev,6.62,ext/vscode,npm,Passed,npm run compile,Passed,ext/vscode/main.js,No,No,,No,load,Error: Cannot find module './dist/extension'
+Azure-bicep,6.15,src/vscode-bicep,npm,Passed,tsc -p tsconfig.json,Passed,src/vscode-bicep/out/extension.js,No,No,,No,load,Error: Automatic publicPath is not supported in this browser
+Azure-vscode-azureterraform,55.0,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+bash-lsp-bash-language-server,39.68,vscode-client,pnpm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,vscode-client/out/extension.js,No,No,,No,load,Error: Cannot find module 'vscode-languageclient/node'
+BeardedBear-bearded-theme,18.9,.,npm,Passed,npm run build,Passed,,No,No,,No,load,package.json has no main/browser entry
+Binaryify-OneDark-Pro,39.05,.,npm,Passed,npm run compile-web,Passed,out/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+bmewburn-vscode-intelephense,26.09,.,npm,Passed,npm run vscode:prepublish,Passed,lib/extension.js,Yes,Yes,activated,Yes,,
+Borvik-vscode-postgres,54.72,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+brapifra-vscode-phpserver,56.25,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+bungcip-better-toml,34.29,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+burkeholland-simple-react-snippets,13.33,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+castwide-vscode-solargraph,33.33,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+certinia-debug-log-analyzer,43.75,lana,pnpm,Passed,tsc -p tsconfig.json,Passed,lana/out/Main.js,No,No,,No,load,entry point not produced by build: Main.js
+Chakroun-Anas-turbo-console-log,84.16,.,npm,Passed,npm run esbuild,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+ChristianKohler-NpmIntellisense,45.71,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+ChristianKohler-PathIntellisense,35.63,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+chrmarti-vscode-regex,20.0,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+clangd-vscode-clangd,38.78,.,npm,Passed,npm run compile,Passed,out/bundle.js,Yes,Yes,activated,Yes,,
+clinyong-vscode-css-modules,37.25,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+CodeZombieCH-vscode-gitignore,32.43,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+codingyu-laravel-goto-view,33.33,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+codota-tabnine-vscode,70.52,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+CoenraadS-Bracket-Pair-Colorizer-2,47.27,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,error: Error: Cannot find module '\sandbox\vscode\node_modules.asar\vscode-textmate',Yes,,
+cs50-ddb50.vsix,7.69,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+cs50-extension-uninstaller.vsix,11.76,.,npm,Failed,,,,,,,No,install,"npm error code EINVALIDPACKAGENAME | npm error Invalid package name ""-"" of package ""-@^0.0.1"": name cannot start with a hyphen. | npm error A complete log of this run can be found in: <local path> | npm error code EINVALIDPACKAGENAME | npm error Invalid package name ""-"" of package ""-@^0.0.1"": name cannot start with a hyphen. | np"
+cs50-presentation-mode.vsix,25.0,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+cschlosser-doxdocgen,45.0,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+cweijan-vscode-database-client,38.11,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types ioredis,mongodb,node,pg,redis,ssh2,tedious,vscode",Passed with type errors,out/extension.js,No,No,,No,load,Error: Cannot find module '@/../package.json'
+danielpinto8zz6-c-cpp-compile-run,45.28,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Dart-Code-Dart-Code,54.01,.,npm,Passed,npm run build,Passed,out/dist/extension.js,Yes,Yes,activated,Yes,,
+Dart-Code-Flutter,23.53,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+deerawan-vscode-dash,26.67,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+denoland-vscode_deno,40.32,.,npm,Passed,npm run vscode:prepublish,Passed,client/dist/main.js,Yes,Yes,activated,Yes,,
+dongli0x00-python-preview,31.75,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+DonJayamanne-gitHistoryVSCode,75.69,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/src/extension.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'globalValue'),Yes,,
+DonJayamanne-javaVSCode,38.46,.,npm,Passed,npm run vscode:prepublish,Failed,,,,,No,build,"node_modules/@types/node/index.d.ts(20,1): error TS1084: Invalid 'reference' directive syntax."
+DonJayamanne-jquerysnippets,33.33,.,npm,Passed,npm run vscode:prepublish,Passed,,No,No,,No,load,package.json has no main/browser entry
+DonJayamanne-vscode-python-manager,43.29,.,npm,Passed,tsc -p tsconfig.json,Passed,out/client/extension.js,Yes,Yes,activated,Yes,,
+DotJoshJohnson-vscode-xml,36.79,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+dotnet-interactive,5.73,src/polyglot-notebooks-vscode,npm,Passed,tsc -p tsconfig.json,Passed,src/polyglot-notebooks-vscode/out/src/vscode-common/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+dotnet-vscode-csharp,63.69,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,Yes,Yes,"error: TypeError: Invalid version. Must be a string. Got type ""undefined"".",Yes,,
+dotnet-vscode-dotnet-pack,28.57,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+dotnet-vscode-dotnet-runtime,53.6,sample,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,rimraf,source-map-support,vscode",Passed with type errors,sample/out/extension.js,No,No,,No,load,"Error: Cannot find module 'dotnet-vscode-dotnet-runtime\sample\node_modules\vscode-dotnet-runtime\dist\extension.js'. Please verify that the package.json has a valid ""main"" entry"
+dsznajder-vscode-es7-javascript-react-snippets,57.89,.,npm,Passed,tsc -p tsconfig.json,Passed,lib/index.js,No,No,,No,load,entry point not produced by build: index.js
+dzhavat-bracket-pair-toggler,25.0,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+ecmel-vscode-html-css,48.0,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+editorconfig-editorconfig-vscode,22.5,.,npm,Passed,tsc -p tsconfig.json,Passed,out/editorConfigMain.js,Yes,Yes,activated,Yes,,
+EmersonGarrido-bracket-pair-dlw,25.0,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+espressif-vscode-esp-idf-extension,38.09,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+fabric8-analytics-fabric8-analytics-vscode-extension,51.47,.,npm,Failed,,,,,,,No,install,"npm error 404 Note that you can also install from a | npm error 404 tarball, folder, http url, or git url. | npm error A complete log of this run can be found in: <local path> | npm error code E401 | npm error 401 Unauthorized - GET https://npm.pkg.github.com/download/@RHEcosystemAppEng/exhort-javascript-api/0.1.1-ea.50/5e588f2e9"
+FallenMax-mithril-emmet,28.57,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types jest,node,prettier,vscode",Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+felipecaputo-git-project-manager,34.48,.,npm,Passed,tsc -p tsconfig.json,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+firefox-devtools-vscode-firefox-debug,66.22,.,npm,Passed,npm run build,Passed,dist/extension.bundle.js,Yes,Yes,activated,Yes,,
+firsttris-vscode-jest-runner,34.38,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+forcedotcom-salesforcedx-vscode,58.01,packages/salesforcedx-apex-debugger,npm,Passed,npm run compile,Failed,,,,,No,build,npm error code 2 | npm error path forcedotcom-salesforcedx-vscode\packages\salesforcedx-apex-debugger | npm error workspace @salesforce/salesforcedx-apex-debugger@63.0.0 | npm error location forcedotcom-salesforcedx-vscode\packages\salesforcedx-apex-debugger | npm error command failed | npm error command C:\WINDOWS\system32\cmd.exe /d /s /c tsc -p ./
+forcedotcom-salesforcedx-vscode-slds,43.1,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+formulahendry-vscode-auto-close-tag,16.67,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+formulahendry-vscode-auto-rename-tag,44.07,packages/extension,npm,Passed,npm run build,Failed,,,,,No,build,error TS2688: Cannot find type definition file for 'node'.
+formulahendry-vscode-code-runner,25.0,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+formulahendry-vscode-docker-explorer,45.1,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+formulahendry-vscode-mysql,38.1,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+formulahendry-vscode-terminal,40.0,.,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+foxundermoon-vs-shell-format,28.57,.,npm,Passed,npm run compile,Passed,dist/extension.js,No,No,,No,load,"Error: ENOENT: no such file or directory, open 'foxundermoon-vs-shell-format\dist\one_ini_bg.wasm'"
+franneck94-vscode-c-cpp-runner,22.5,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types minimatch,node,vscode",Passed with type errors,dist/main.js,Yes,Yes,activated,Yes,,
+fwcd-vscode-kotlin,42.5,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+george-alisson-html-preview-vscode,60.34,.,npm,Passed,tsc -p tsconfig.json,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+github-vscode-github-actions,47.64,.,npm,Passed,npm run build,Passed,dist/extension-node.js,Yes,Yes,error: Error: Pending response rejected since connection got disposed,Yes,,
+gitkraken-vscode-gitlens,60.05,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/gitlens.js,No,No,,No,load,entry point not produced by build: gitlens.js
+gitpod-io-openvscode-server,67.36,extensions/bat,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+glenn2223-vscode-live-sass-compiler,50.0,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+glideapps-quicktype,28.85,packages/quicktype-vscode,npm,Passed,npm run build,Failed,,,,,No,build,npm error code 2 | npm error path glideapps-quicktype\packages\quicktype-vscode | npm error workspace quicktype@23.0.122 | npm error location glideapps-quicktype\packages\quicktype-vscode | npm error command failed | npm error command C:\WINDOWS\system32\cmd.exe /d /s /c tsc -p ./
+glitchbl-laravel-create-view,23.81,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+golang-vscode-go,32.38,extension,npm,Passed,npm run compile,Passed,extension/dist/goMain.js,Yes,Yes,error: ,Yes,,
+graphql-graphiql,47.2,packages/vscode-graphql,npm,Passed,npm run compile,Failed,,,,,No,build,npm error code 1 | npm error path graphql-graphiql\packages\vscode-graphql | npm error workspace vscode-graphql@0.13.0 | npm error location graphql-graphiql\packages\vscode-graphql | npm error command failed | npm error command C:\WINDOWS\system32\cmd.exe /d /s /c node esbuild
+HarshdeepGupta-live-html-preview,50.0,.,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+hashicorp-vscode-terraform,26.2,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,error: Error: Unable to launch language server: EntryNotFound (FileSystemError),Yes,,
+hbenl-vscode-test-explorer,28.12,.,npm,Passed,npm run build,Passed,out/main.js,Yes,Yes,activated,Yes,,
+hediet-vscode-drawio,47.27,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types copy-webpack-plugin,mithril,node,vscode,xml-formatter",Passed,dist/extension/index,No,No,,No,load,entry point not produced by build: index
+hellopao-view-in-browser,40.0,.,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+hoovercj-vscode-power-mode,35.19,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'workspaceFolderValue'),Yes,,
+Huachao-vscode-restclient,62.4,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+humy2833-FTP-Simple,10.0,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+iCrawl-discord-vscode,30.77,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,Yes,Yes,error: TypeError: config.workspaceExcludePatterns is not iterable,Yes,,
+idahogurl-vs-code-prettier-eslint,7.48,.,npm,Passed,npm run build:extension,Passed,dist/extension.js,No,No,,No,load,Error: Cannot find module './worker.mjs'
+IHunte-Laravel-Blade-Wrapper,33.33,.,npm,Passed,npm run compile,Passed,out/wrapper.js,Yes,Yes,activated,Yes,,
+ikappas-vscode-phpcs,53.33,phpcs,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,phpcs/out/src/extension.js,Yes,Yes,activated,Yes,,
+infeng-vscode-react-typescript,12.5,.,npm,Passed,tsc -p tsconfig.json,Failed,,,,,No,build,"error TS18003: No inputs were found in config file 'infeng-vscode-react-typescript/tsconfig.json'. Specified 'include' paths were '[""**/*""]' and 'exclude' paths were '[]'."
+infinity1207-angular2-switcher,36.84,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+ivalexa-vscode-angular2-files,49.18,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+janisdd-vscode-edit-csv,26.06,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+jchannon-csharpextensions,20.83,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+jest-community-vscode-jest,65.17,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+jmrog-vscode-nuget-package-manager,62.86,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types expect,mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+johnpapa-vscode-angular-snippets,7.41,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+johnpapa-vscode-peacock,36.0,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension-node.js,Yes,Yes,activated,Yes,,
+JohnstonCode-svn-scm,72.77,.,npm,Passed,tsc -p tsconfig.json,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+juanfranblanco-vscode-solidity,54.39,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+julia-vscode-julia-vscode,10.76,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'indexOf'),Yes,,
+junstyle-vscode-php-cs-fixer,35.29,.,npm,Passed,npm run build,Passed,index.js,Yes,Yes,activated,Yes,,
+kamikillerto-vscode-colorize,57.89,.,npm,Passed,npm run compile,Passed,client/out/extension.js,Yes,Yes,activated,Yes,,
+kasecato-vscode-docomment,41.46,.,npm,Passed,npm run compile,Passed,dist/extension-node.js,Yes,Yes,activated,Yes,,
+kasecato-vscode-intellij-idea-keybindings,47.37,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension-node,No,No,,No,load,entry point not produced by build: extension-node
+kbrose-vsc-python-indent,21.21,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,out/extension.js,No,No,,No,load,Error: Cannot find module './parse-wasm/pythonindent'
+kisstkondoros-codemetrics,43.33,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+kisstkondoros-gutter-preview,64.29,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+kleber-swf-vscode-unity-code-snippets,17.5,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+KnisterPeter-vscode-github,59.38,.,npm,Passed,npm run compile,Passed,out/src/main.js,Yes,Yes,activated,Yes,,
+kokororin-vscode-phpfmt,41.03,.,pnpm,Passed,tsc -p tsconfig.json,Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+kondratyev-nv-vscode-python-test-adapter,36.05,.,npm,Passed,npm run build,Passed,out/src/main.js,Yes,Yes,activated,Yes,,
+kreativjos-csharpextensions,44.44,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+LeetCode-OpenSource-vscode-leetcode,50.0,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types fs-extra,lodash,markdown-it,mocha,node,require-from-string,vscode",Passed,out/src/extension.js,No,No,,No,load,TypeError: Cannot read properties of undefined (reading 'defaultValue')
+leizongmin-vscode-node-module-intellisense,30.0,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,resolve,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+lishu-vscode-svg2,27.63,.,npm,Passed,tsc -p tsconfig.json,Passed,client/out/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+liximomo-vscode-sftp,73.08,.,npm,Passed,npm run compile,Failed,,,,,No,build,"ERROR in liximomo-vscode-sftp\node_modules\ignore\index.d.ts | [tsl] ERROR in liximomo-vscode-sftp\node_modules\ignore\index.d.ts(14,64) | ERROR in liximomo-vscode-sftp\node_modules\ignore\index.d.ts | [tsl] ERROR in liximomo-vscode-sftp\node_modules\ignore\index.d.ts(22,30) | ERROR in liximomo-vscode-sftp\node_mo"
+Lonefy-vscode-JS-CSS-HTML-formatter,36.36,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types node,resolve-from,strip-json-comments,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+lostintangent-gitdoc,42.86,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Marus-cortex-debug,56.49,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+material-extensions-vscode-material-icon-theme,9.22,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension/desktop/extension.cjs,No,No,,No,load,entry point not produced by build: extension.cjs
+mattbierner-vscode-color-info,45.95,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+mgmcdermott-vscode-language-babel,7.14,.,pnpm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+mhutchie-vscode-git-graph,56.57,.,npm,Passed,"tsc -p src/tsconfig.json -p web/tsconfig.json --skipLibCheck --types jest,node,vscode",Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-azure-pipelines-vscode,8.43,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-azuredatastudio,37.93,extensions/admin-pack,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+microsoft-playwright-vscode,64.22,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-autopep8,13.95,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-azure-account,55.28,.,npm,Passed,npm run build,Passed,main.js,No,No,,No,load,Error: Cannot find module './dist/extension.bundle'
+Microsoft-vscode-azureappservice,58.65,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types dotenv,fs-extra,gulp,mocha,node,vscode",Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-azurearmtools,34.93,.,npm,Passed,npm run webpack,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-azurecli,12.2,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-azurecontainerapps,72.99,.,npm,Passed,npm run build,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-azurefunctions,60.14,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types fs-extra,gulp,gulp-filter,mocha,node,ps-tree,semver,vscode,websocket,xml2js,xregexp",Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-azureresourcegroups,54.19,.,npm,Passed,npm run build,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-azurestaticwebapps,44.04,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types fs-extra,git-url-parse,gulp,mocha,node,semver,vscode",Passed,main.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-azurestorage,67.48,.,npm,Passed,npm run build,Passed,main.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-azurevirtualmachines,55.93,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types fs-extra,gulp,mocha,node,vscode,which",Passed,main.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-black-formatter,18.75,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-chrome-debug-core,38.55,.,npm,Passed,npm run build,Passed,out/src/index.js,Yes,No,,Yes,,
+microsoft-vscode-cmake-tools,11.66,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/main,No,No,,No,load,entry point not produced by build: main
+microsoft-vscode-cosmosdb,81.76,.,npm,Passed,npm run build,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-cpptools,14.13,Extension,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,node-fetch,plist,proxyquire,semver,shell-quote,sinon,tmp,vscode,which,yauzl",Passed with type errors,Extension/dist/src/main.js,No,No,,No,load,Error: Cannot find module '../nativeStrings'
+microsoft-vscode-docker,76.92,.,npm,Passed,npm run build,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-edge-devtools,33.06,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-eslint,18.9,.,npm,Passed,tsc -p tsconfig.json,Passed,client/out/extension,No,No,,No,load,entry point not produced by build: extension
+microsoft-vscode-flake8,16.18,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-gradle,34.41,extension,npm,Passed,npm run compile,Failed,,,,,No,build,"src/test/unit/gradleTasks.test.ts(18,44): error TS2307: Cannot find module '../../proto/gradle_pb' or its corresponding type declarations. | src/test/unit/recentTasks.test.ts(29,44): error TS2307: Cannot find module '../../proto/gradle_pb' or its corresponding type declarations. | src/test/unit/taskUtil.test.ts(7,56): error TS2307: Cannot find module '../../proto/gradle_pb' or its corresponding ty"
+microsoft-vscode-hexeditor,63.73,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,error: TypeError: Right-hand side of 'instanceof' is not an object,Yes,,
+Microsoft-vscode-htmlhint,13.64,htmlhint,npm,Passed,npm run compile,Passed,htmlhint/out/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-isort,20.99,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-java-debug,42.86,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-java-dependency,40.53,.,npm,Passed,npm run compile,Passed,main.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-java-pack,55.51,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-java-test,24.43,.,npm,Passed,npm run compile,Passed,main.js,No,No,,No,load,Error: Cannot find module './dist/extension.bundle'
+Microsoft-vscode-jshint,16.67,.,npm,Passed,npm run compile,Passed,jshint/out/extension.js,No,No,,No,load,load check crashed
+Microsoft-vscode-jupyter,61.32,.,npm,Passed,npm run webpack,Failed,,,,,No,build,[1m[31mERROR[39m[22m in [1m[32mmain[39m[22m | [1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './src' in 'Microsoft-vscode-jupyter'[39m[22m | webpack 5.94.0 compiled with [1m[31m1 error[39m[22m and [1m[33m1 warning[39m[22m in 100 ms
+Microsoft-vscode-jupyter-cell-tags,32.14,.,npm,Passed,npm run compile,Passed,out/extension-node.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-jupyter-slideshow,22.73,.,npm,Passed,npm run compile,Passed,out/extension-node.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-livepreview,34.91,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-lombok,18.03,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-makefile-tools,6.64,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types chai,chai-as-promised,chai-string,glob,mocha,node,uuid,vscode",Passed,dist/main,No,No,,No,load,entry point not produced by build: main
+Microsoft-vscode-maven,42.79,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-mono-debug,8.11,.,npm,Passed,npm run compile,Failed,,,,,No,build,"$ C:\Program Files\nodejs\npm.CMD run compile | > mono-debug@0.16.3 compile | > make build | 'make' is not recognized as an internal or external command, | operable program or batch file."
+Microsoft-vscode-mssql,38.73,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,"error: Error: ENOENT: no such file or directory, open 'Microsoft-vscode-mssql\out\src\config.json'",Yes,,
+Microsoft-vscode-notebook-renderers,32.35,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension_renderer/index.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-npm-scripts,15.0,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+Microsoft-vscode-postgresql,48.89,.,npm,Passed,tsc -p tsconfig.json,Failed,,,,,No,build,error TS2688: Cannot find type definition file for 'node'.
+Microsoft-vscode-pull-request-github,53.13,.,npm,Passed,npm run compile,Failed,,,,,No,build,[webpack-cli] [31mError: Command failed: yarn tsc -p Microsoft-vscode-pull-request-github\tsconfig.browser.json --showConfig | at genericNodeError (node:internal/errors:985:15) | at wrappedFn (node:internal/errors:539:14)
+Microsoft-vscode-pwa,46.41,.,npm,Passed,npm run compile,Passed,src/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+microsoft-vscode-pylint,19.23,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-python,54.4,.,npm,Passed,tsc -p tsconfig.json,Passed,out/client/extension.js,Yes,Yes,error: TypeError: Cannot convert a Symbol value to a string,Yes,,
+microsoft-vscode-python-debugger,72.63,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-react-native,21.67,.,npm,Passed,npm run build,Failed,,,,,No,build,"[31msrc\extension\rn-extension.ts(152,21): [39merror TS2345: Argument of type 'ReactNativeDebugDynamicConfigProvider' is not assignable to parameter of type 'DebugConfigurationProvider'. | TypeScript: [35m3[39m semantic errors | TypeScript: emit [31mfailed[39m | [18:52:45] 'runBuild' errored after 3.54 s | [18:52:45] Error: TypeScript: Compilation failed | [18:52:45] 'build' errored after 3."
+microsoft-vscode-serial-monitor,7.14,.,npm,Passed,npm run build,Passed,dist/api.js,Yes,No,,No,load,entry module does not export activate()
+Microsoft-vscode-spring-boot-dashboard,44.83,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-spring-initializr,57.81,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-sublime-keybindings,30.56,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+microsoft-vscode-test-adapter-converter,21.74,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-tslint,37.04,tslint,npm,Passed,npm run compile,Passed,tslint/out/extension.js,Yes,Yes,activated,Yes,,
+Microsoft-vscode-typescript-tslint-plugin,31.82,.,npm,Passed,npm run compile,Passed,out/index.js,Yes,Yes,activated,Yes,,
+mihai-vlc-path-autocomplete,37.04,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+mike7515-code-beautifier,27.78,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types js-beautify,mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+mintlify-vscode-docs,54.97,vscode,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types glob,mocha,node,vscode",Passed with type errors,vscode/dist/extension.js,Yes,Yes,error: TypeError: Cannot destructure 'currentColorScheme' as it is undefined.,Yes,,
+misogi-vscode-ruby-rubocop,41.38,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+mitaki28-vscode-clang,54.17,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'globalLanguageValue'),Yes,,
+mjbvz-vscode-markdown-checkboxes,18.18,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types markdown-it,vscode,vscode-notebook-renderer",Passed,dist/index.js,No,No,,No,load,entry point not produced by build: index.js
+mjbvz-vscode-markdown-emoji,16.67,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types markdown-it,vscode,vscode-notebook-renderer",Passed,dist/index.js,No,No,,No,load,entry point not produced by build: index.js
+mjbvz-vscode-markdown-mermaid,38.71,.,npm,Passed,npm run vscode:prepublish,Passed,dist/index.js,Yes,Yes,activated,Yes,,
+mohd-akram-vscode-html-format,38.46,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+mongodb-js-vscode,55.88,.,npm,Passed,npm run compile,Failed,,,,,No,build,"src/views/webview-app/connection-status.tsx(129,15): error TS2322: Type '{ children: Element; target: ""_blank""; rel: string; as: string; href: string; ""aria-label"": string; }' is not assignable to type 'IntrinsicAttributes & (((Omit<Omit<{}, ""as""> & { as: ComponentType<{ children?: ReactNode; }>; }, ""size"" | ""children"" | ... 9 more ... | ""active""> & Either<...>) | ... 5 more ... | Omit<...>) & Ref"
+mrcrowl-vscode-easy-less,46.67,.,npm,Passed,npm run compile,Passed,out/easyLess.js,Yes,Yes,activated,Yes,,
+mrmlnc-vscode-scss,57.3,.,npm,Passed,npm run compile,Passed,out/client.js,Yes,Yes,activated,Yes,,
+ms-iot-vscode-ros,52.04,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,"error: Error: ENOENT: no such file or directory, scandir 'C:\opt\ros'",Yes,,
+mshr-h-vscode-verilog-hdl-support,14.78,.,npm,Passed,npm run vscode:prepublish,Passed,dist/main.js,Yes,Yes,activated,Yes,,
+mtxr-vscode-sqltools,43.66,.,npm,Passed,npm run build,Failed,,,,,No,build,"$ C:\Program Files\nodejs\npm.CMD run build | > sqltools@1.0.0 build | > yarn --cwd ./build-tools run build | 'yarn' is not recognized as an internal or external command, | operable program or batch file."
+naoray-laravel-goto-components,44.44,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+negokaz-vscode-live-server-preview,25.0,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+neild3r-vscode-php-docblocker,42.11,.,npm,Passed,tsc -p tsconfig.json,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+NeverCL-vscode-java-run,35.29,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+NilsJPWerner-autoDocstring,43.01,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Njanderson-resmon,15.79,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+njqdev-vscode-python-typehint,56.1,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+nrwl-nx-console,54.12,apps/vscode,npm,Passed,tsc -p tsconfig.json,Passed,apps/vscode/main.js,No,No,,No,load,entry point not produced by build: main.js
+oderwat-vscode-indent-rainbow,18.52,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+onecentlin-laravel-blade-snippets-vscode,42.22,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+oracle-javavscode,29.41,vscode,npm,Passed,npm run compile,Passed,vscode/out/extension.js,No,No,,No,load,"Error: ENOENT: no such file or directory, open 'C:\oracle-javavscode\vscode\l10n\bundle.l10n.en.json'"
+peakchen90-vscode-open-in-default-browser,21.05,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+pmneo-ts-importer,38.46,.,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,out/TypeScriptImporter.js,Yes,Yes,activated,Yes,,
+PowerShell-vscode-powershell,32.14,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,error: Error: activate() did not settle within 15s,Yes,,
+pranaygp-vscode-css-peek,26.79,.,npm,Passed,tsc -p tsconfig.json,Passed,client/out/extension,No,No,,No,load,entry point not produced by build: extension
+prettier-prettier-vscode,19.39,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+prisma-language-tools,34.02,packages/vscode,npm,Passed,npm run build,Passed,packages/vscode/dist/src/extension.js,Yes,Yes,activated,Yes,,
+qjebbs-vscode-plantuml,47.55,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+qwtel-sqlite-viewer-vscode,33.93,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+redhat-developer-vscode-commons,35.48,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+redhat-developer-vscode-java,41.15,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,error: SyntaxError: Unexpected end of JSON input,Yes,,
+redhat-developer-vscode-xml,14.21,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,error: Error: Failed to launch binary XML language server and no Java is installed,Yes,,
+redhat-developer-vscode-yaml,42.86,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+REditorSupport-vscode-R,37.58,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,"error: Error: ENOENT: no such file or directory, watch '<local path>'",Yes,,
+RiFi2k-format-html-in-php,28.57,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+ritwickdey-vscode-live-sass-compiler,31.43,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+ritwickdey-vscode-live-server,34.69,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+rubyide-vscode-ruby,47.53,packages/vscode-ruby,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+rust-lang-vscode-rust,49.33,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+ryu1kn-vscode-partial-diff,67.12,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+serayuzgur-crates,48.84,.,npm,Passed,npm run vscode:prepublish,Passed,out/main.js,Yes,Yes,activated,Yes,,
+Sertion-vscode-gitblame,65.0,.,npm,Passed,npm run build,Passed,out/src/index.js,Yes,Yes,activated,Yes,,
+shanalikhan-code-settings-sync,29.9,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types chai,express,fs-extra,lodash,mocha,node,node-fetch,recursive-readdir,vscode",Passed with type errors,out/extension.js,No,No,,No,load,TypeError: Cannot read properties of undefined (reading 'split')
+shardulm94-vscode-trailingspaces,24.39,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+shd101wyy-vscode-markdown-preview-enhanced,20.97,.,npm,Passed,npm run build,Passed,out/native/extension.js,Yes,Yes,activated,Yes,,
+Shopify-ruby-lsp,6.57,vscode,npm,Passed,npm run compile,Passed,vscode/out/extension.js,Yes,Yes,activated,Yes,,
+shufo-vscode-blade-formatter,13.33,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+sibiraj-s-vscode-scss-formatter,30.95,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+SimonSiefke-vscode-svg-preview,33.63,packages/extension,npm,Passed,tsc -p tsconfig.json,Failed,,,,,No,build,"../websocket-server/src/createWebsocketServer.ts(1,23): error TS2307: Cannot find module 'ws' or its corresponding type declarations."
+skyran1278-js-jsx-snippets,20.0,.,npm,Passed,npm run build,Passed,build/extension.js,Yes,Yes,activated,Yes,,
+sleistner-vscode-fileutils,57.89,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+soates-Auto-Import,61.11,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+SonarSource-sonarlint-vscode,39.93,.,npm,Passed,npm run webpack,Passed,dist/extension.js,Yes,Yes,"error: Error: The Java Runtime Environment can not be located. Please install a JRE, or configure its path with the",Yes,,
+sql-formatter-org-sql-formatter,75.0,.,npm,Passed,npm run build,Failed,,,,,No,build,"$ C:\Program Files\nodejs\npm.CMD run build | > sql-formatter@15.4.10 build | > yarn grammar && npm-run-all --parallel build:tsup build:webpack | 'yarn' is not recognized as an internal or external command, | operable program or batch file."
+stef-levesque-vscode-shader,29.73,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+streetsidesoftware-vscode-spell-checker,50.27,.,npm,Passed,npm run build,Passed,packages/client/dist/extension.cjs,Yes,Yes,error: Error: Failed to activate: (start client) Error: Pending response rejected since connection got disposed,Yes,,
+stringham-move-ts,35.29,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types fs-extra-promise,minimatch,mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+styled-components-vscode-styled-components,11.11,.,npm,Passed,npm run compile,Passed,dist/extension.js,No,No,,No,load,Error: Cannot find module './parser/cssParser'
+stylelint-vscode-stylelint,54.31,.,npm,Passed,npm run vscode:prepublish,Passed,dist/index.js,No,No,,No,load,load check crashed
+SudoKillMe-vscode-extensions-open-in-browser,19.23,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+sveltejs-language-tools,34.41,packages/svelte-vscode,pnpm,Passed,pnpm run build,Passed,packages/svelte-vscode/dist/src/extension.js,Yes,Yes,activated,Yes,,
+tailwindlabs-tailwindcss-intellisense,45.95,packages/vscode-tailwindcss,pnpm,Passed,pnpm run build,Passed,packages/vscode-tailwindcss/dist/extension.js,Yes,Yes,activated,Yes,,
+tal7aouy-theme,51.52,.,npm,Passed,npm run build,Passed,,No,No,,No,load,package.json has no main/browser entry
+tamasfe-taplo,12.47,editors/vscode,yarn-berry,Passed,yarn run build,Passed,editors/vscode/dist/extension.js,Yes,Yes,error: Error: Pending response rejected since connection got disposed,Yes,,
+TheColorRed-vscode-laravel-artisan,77.61,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+TheRealSyler-vscode-sass-indented,56.25,.,npm,Passed,tsc -p tsconfig.json,Passed,dist/extension,No,No,,No,load,entry point not produced by build: extension
+tht13-html-preview-vscode,57.89,.,npm,Passed,tsc -p tsconfig.json,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+tht13-Python-vscode,35.48,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/client/src/pythonMain.js,Yes,Yes,error: TypeError: Cannot read properties of undefined (reading 'document'),Yes,,
+TobiahZ-unity-tools,28.0,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Tom-Bonnike-vscode-formatting-toggle,38.89,.,npm,Passed,npm run vscode:prepublish,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+tonybaloney-vscode-pets,8.38,.,npm,Passed,npm run compile,Passed,out/extension/extension.js,Yes,Yes,activated,Yes,,
+twxs-vs.language.cmake,8.7,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+Tyriar-vscode-lorem-ipsum,11.11,.,npm,Passed,npm run compile-web,Passed,extension.js,Yes,Yes,activated,Yes,,
+Tyriar-vscode-sort-lines,7.23,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+usernamehw-vscode-error-lens,21.05,.,npm,Passed,npm run vscode:prepublish,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+vadimcn-codelldb,11.79,.,npm,Passed,tsc -p extension/tsconfig.json,Passed,extension.js,No,No,,No,load,entry point not produced by build: extension.js
+vincaslt-vscode-highlight-matching-tag,44.44,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+vscode-django-vscode-django,9.86,.,npm,Passed,npm run compile,Passed,out/extension.js,No,No,,No,load,TypeError: Cannot read properties of undefined (reading 'exclude')
+vscode-icons-vscode-icons,9.35,.,npm,Passed,npm run compile,Passed,out/src/index.js,Yes,Yes,error: TypeError: Cannot convert a Symbol value to a string,Yes,,
+vscode-kubernetes-tools-vscode-kubernetes-tools,63.82,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+vscode-shellcheck-vscode-shellcheck,39.29,.,npm,Passed,npm run build,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+VSCodeVim-Vim,86.96,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types diff,diff-match-patch,glob,lodash,mocha,node,parsimmon,sinon,vscode",Passed,out/extension.js,No,No,,No,load,Error: Cannot find module 'platform/constants'
+vuejs-language-tools,33.69,extensions/vscode,pnpm,Passed,pnpm run build,Passed,extensions/vscode/client.js,Yes,Yes,activated,Yes,,
+vuejs-vetur,39.29,.,npm,Passed,"tsc -p client/tsconfig.json -p scripts/tsconfig.json -p server/tsconfig.json --skipLibCheck --types glob,js-yaml,lodash,minimist,mocha,node,shelljs,vscode",Passed with type errors,dist/vueMain.js,Yes,Yes,activated,Yes,,
+vysker-vscode-php-formatter,23.33,.,npm,Passed,tsc -p tsconfig.json --skipLibCheck --types vscode,Passed with type errors,out/extension.js,Yes,Yes,activated,Yes,,
+wakatime-vscode-wakatime,37.84,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+wesbos-cobalt2-vscode,12.5,.,npm,Passed,npm run bundle,Passed,,No,No,,No,load,package.json has no main/browser entry
+whenSunSet-vscode-chatgpt,25.0,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+whizkydee-vscode-palenight-theme,7.5,.,npm,Passed,,Failed,,,,,No,build,no build script or tsconfig.json
+wijmo-gc-excelviewer,12.5,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+withastro-language-tools,38.87,packages/vscode,pnpm,Passed,tsc -p tsconfig.json,Passed,packages/vscode/dist/node/client.js,No,No,,No,load,entry point not produced by build: client.js
+wix-import-cost,22.32,packages/vscode-import-cost,npm,Passed,npm run build,Passed,packages/vscode-import-cost/dist/extension.electron.js,Yes,Yes,activated,Yes,,
+wmaurer-vscode-change-case,33.33,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types mocha,node,vscode",Passed with type errors,out/src/extension.js,Yes,Yes,activated,Yes,,
+Wscats-browser-preview,16.67,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Wscats-compile-hero,17.0,.,npm,Passed,npm run compile,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+xaverh-vscode-clang-format-provider,18.18,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+xdebug-vscode-php-debug,35.59,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+yandeu-five-server-vscode,27.5,.,npm,Passed,npm run compile,Passed,dist/bundle/subdir/main.js,Yes,Yes,activated,Yes,,
+yoavbls-pretty-ts-errors,49.02,.,npm,Passed,npm run compile,Passed,dist/extension.js,Yes,Yes,activated,Yes,,
+yzhang-gh-vscode-markdown,43.59,.,npm,Passed,npm run build,Failed,,,,,No,build,"> markdown-all-in-one@3.6.2 build | > npm run build-wasm && node ./build/build.js | > markdown-all-in-one@3.6.2 build-wasm | > cd ./src/zola-slug && wasm-pack build --release | 'wasm-pack' is not recognized as an internal or external command, | operable program or batch file."
+zabel-xyz-local-history,28.57,.,npm,Passed,npm run compile,Passed,out/src/extension.js,Yes,Yes,activated,Yes,,
+ZainChen-vscode-json,7.14,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+Zignd-HTML-CSS-Class-Completion,48.39,.,npm,Passed,"tsc -p tsconfig.json --skipLibCheck --types bluebird,css,glob,htmlparser2,lodash,mocha,node,request,request-promise,verror,vscode",Passed,dist/extension.js,No,No,,No,load,entry point not produced by build: extension.js
+zobo-vscode-php-intellisense,13.51,.,npm,Passed,npm run build,Passed,out/extension.js,Yes,Yes,activated,Yes,,
+zxh0-vscode-proto3,23.53,.,npm,Passed,npm run vscode:prepublish,Passed,out/src/proto3Main.js,Yes,Yes,activated,Yes,,

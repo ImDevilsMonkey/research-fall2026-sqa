@@ -1,0 +1,5 @@
+work/
+harness/node_modules/
+harness/__missing__/
+__pycache__/
+*.pyc
